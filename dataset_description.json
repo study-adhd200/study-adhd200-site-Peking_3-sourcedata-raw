@@ -1,0 +1,20 @@
+{
+  "Name": "ADHD200 - Peking_3",
+  "BIDSVersion": "1.4.2",
+  "Authors": [
+    "Yu-feng Wang",
+    "Yu-feng Zang",
+    "Li Sun",
+    "Qing-jiu Cao",
+    "Li An"
+  ],
+  "Acknowledgements": "Jue-jing RenDe-yi WangSu-fang LiZu-lai PengPeng WangYun-yun ZhuZhao Qing",
+  "Funding": [
+    "The Commonwealth Sciences Foundation, Ministry of Health, China (200802073)",
+    "The National Foundation, Ministry of Science and Technology, China (2007BAI17B03)",
+    "The National Natural Sciences Foundation, China (30970802)",
+    "The Funds for International Cooperation of the National Natural Science Foundation of China (81020108022)",
+    "The National Natural Science Foundation of China (8100059)",
+    "Open Research Fund of the State Key Laboratory of Cognitive Neuroscience and Learning"
+  ]
+}
